@@ -3,16 +3,16 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"KebunSegar_atlas_1", frames: [[1188,601,121,130],[322,1476,520,220],[322,1956,520,64],[704,1698,256,256],[806,843,256,256],[723,1101,256,256],[1064,843,256,256],[981,1101,256,256],[844,1359,256,256],[1102,1359,256,256],[1239,1101,256,256],[806,422,535,177],[962,1617,256,256],[1220,1617,256,256],[1360,1359,256,256],[1618,1312,285,136],[1478,1617,256,256],[1618,1450,269,127],[1322,624,256,256],[1580,684,256,256],[1497,942,256,256],[1765,422,260,260],[322,1150,399,324],[0,386,360,380],[386,0,360,380],[0,768,360,380],[0,1150,320,420],[0,1572,320,420],[748,0,320,420],[1070,0,320,420],[1392,0,320,420],[0,0,384,384],[1714,0,320,420],[1838,766,120,120],[362,908,200,200],[844,1617,79,79],[1343,422,420,200],[1838,684,200,80],[962,1875,520,110],[1497,1200,520,110],[1484,1875,520,110],[362,386,220,520],[584,422,220,520],[322,1698,380,240],[806,601,380,240],[1322,882,140,140],[1755,942,240,240]]},
-		{name:"KebunSegar_atlas_2", frames: [[1284,826,384,384],[0,1068,384,384],[386,1068,384,384],[772,1068,384,384],[1158,1212,384,384],[1544,1212,384,384],[0,1454,384,384],[386,1454,384,384],[772,1454,384,384],[1158,1598,384,384],[0,282,620,260],[0,0,700,280],[1544,1598,384,384],[702,0,512,340],[1216,0,512,340],[622,342,640,240],[1264,342,640,240],[0,584,640,240],[642,584,640,240],[1284,584,640,240],[0,826,640,240],[642,826,640,240]]},
-		{name:"KebunSegar_atlas_3", frames: [[0,0,512,512],[0,1542,600,340],[602,1542,600,340],[1204,1542,600,340],[0,514,512,512],[0,1028,512,512],[514,0,512,512],[1028,0,512,512],[514,514,512,512],[514,1028,512,512],[1028,514,512,512],[1028,1028,512,512]]},
-		{name:"KebunSegar_atlas_4", frames: [[642,1536,512,512],[622,0,512,512],[1156,0,512,512],[1156,514,512,512],[1156,1028,512,512],[0,562,520,640],[522,562,520,520],[0,0,620,560],[0,1536,640,420],[0,1204,900,330]]},
-		{name:"KebunSegar_atlas_5", frames: [[0,0,600,840],[602,0,600,840],[1204,0,600,840],[0,1104,922,511],[0,1617,1920,184],[0,842,1920,260]]},
-		{name:"KebunSegar_atlas_6", frames: [[0,982,1859,286],[0,0,760,980],[762,0,760,980]]},
-		{name:"KebunSegar_atlas_7", frames: [[0,0,1920,574],[0,576,1920,486],[0,1064,1920,421],[0,1487,1920,420]]},
-		{name:"KebunSegar_atlas_8", frames: [[0,1082,1783,931],[0,0,1920,1080]]},
-		{name:"KebunSegar_atlas_9", frames: [[0,0,1920,1080]]},
-		{name:"KebunSegar_atlas_10", frames: [[0,0,1920,1080]]}
+		{name:"KebunSegar_atlas_1", frames: [[0,0,1920,1080]]},
+		{name:"KebunSegar_atlas_2", frames: [[0,0,1920,1080]]},
+		{name:"KebunSegar_atlas_3", frames: [[0,1082,1783,931],[0,0,1920,1080]]},
+		{name:"KebunSegar_atlas_4", frames: [[0,0,1920,574],[0,576,1920,486],[0,1064,1920,421],[0,1487,1920,420]]},
+		{name:"KebunSegar_atlas_5", frames: [[0,982,1859,286],[0,0,760,980],[762,0,760,980]]},
+		{name:"KebunSegar_atlas_6", frames: [[0,0,600,840],[602,0,600,840],[1204,0,600,840],[0,1104,922,511],[0,1617,1920,184],[0,842,1920,260]]},
+		{name:"KebunSegar_atlas_7", frames: [[642,1536,512,512],[622,0,512,512],[1156,0,512,512],[1156,514,512,512],[1156,1028,512,512],[0,562,520,640],[522,562,520,520],[0,0,620,560],[0,1536,640,420],[0,1204,900,330]]},
+		{name:"KebunSegar_atlas_8", frames: [[0,0,512,512],[0,1542,600,340],[602,1542,600,340],[1204,1542,600,340],[0,514,512,512],[0,1028,512,512],[514,0,512,512],[1028,0,512,512],[514,514,512,512],[514,1028,512,512],[1028,514,512,512],[1028,1028,512,512]]},
+		{name:"KebunSegar_atlas_9", frames: [[1284,826,384,384],[0,1068,384,384],[386,1068,384,384],[772,1068,384,384],[1158,1212,384,384],[1544,1212,384,384],[0,1454,384,384],[386,1454,384,384],[772,1454,384,384],[1158,1598,384,384],[0,282,620,260],[0,0,700,280],[1544,1598,384,384],[702,0,512,340],[1216,0,512,340],[622,342,640,240],[1264,342,640,240],[0,584,640,240],[642,584,640,240],[1284,584,640,240],[0,826,640,240],[642,826,640,240]]},
+		{name:"KebunSegar_atlas_10", frames: [[1188,601,121,130],[322,1476,520,220],[322,1956,520,64],[704,1698,256,256],[806,843,256,256],[723,1101,256,256],[1064,843,256,256],[981,1101,256,256],[844,1359,256,256],[1102,1359,256,256],[1239,1101,256,256],[806,422,535,177],[962,1617,256,256],[1220,1617,256,256],[1360,1359,256,256],[1618,1312,285,136],[1478,1617,256,256],[1618,1450,269,127],[1322,624,256,256],[1580,684,256,256],[1497,942,256,256],[1765,422,260,260],[322,1150,399,324],[0,386,360,380],[386,0,360,380],[0,768,360,380],[0,1150,320,420],[0,1572,320,420],[748,0,320,420],[1070,0,320,420],[1392,0,320,420],[0,0,384,384],[1714,0,320,420],[1838,766,120,120],[362,908,200,200],[844,1617,79,79],[1343,422,420,200],[1838,684,200,80],[962,1875,520,110],[1497,1200,520,110],[1484,1875,520,110],[362,386,220,520],[584,422,220,520],[322,1698,380,240],[806,601,380,240],[1322,882,140,140],[1755,942,240,240]]}
 ];
 
 
@@ -37,756 +37,756 @@ lib.ssMetadata = [
 
 
 (lib.AirLaut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.initialize(ss["KebunSegar_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.AnakBerdiri_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.initialize(ss["KebunSegar_atlas_6"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.AnakBersorak_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.initialize(ss["KebunSegar_atlas_6"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.AnakKeranjang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.initialize(ss["KebunSegar_atlas_6"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Anggur_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
+	this.initialize(ss["KebunSegar_atlas_7"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Angka10_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka1_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka2_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka3_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka4_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka5_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka6_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(6);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka7_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(7);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka8_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(8);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Angka9_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(9);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Apel_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.ApelSedih_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Awan1_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(10);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Awan2_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Awan3_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(11);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BarisSkor_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BintangKosong_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BintangLaut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BintangPenuh_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Brokoli_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnCentang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnHome_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(6);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnJeda_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(7);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnKembali_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(8);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnLanjut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(9);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnMain_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(10);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnMulaiBesar_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(11);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnMusik_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(12);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnMusikMati_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(13);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnPetunjuk_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(14);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnPetunjukBesar_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(15);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnSilang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(16);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnSkorBesar_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(17);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnSuara_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(18);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnSuaraMati_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(19);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BtnUlang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(20);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BukitJauh_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_7"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BukitTengah_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_7"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.BungaPutih_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_6"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Gelembung_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(21);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.IkanBadut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.IkanBiru_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.JalanTanah_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(22);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.JawabanHijau_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.JawabanOranye_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.JawabanUngu_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Jeruk_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KarangOranye_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(23);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KarangPink_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(24);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KarangUngu_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(25);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuKosong_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(12);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuLevel1_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(26);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuLevel2_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(27);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuLevel3_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(28);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuLevel4_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(29);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuLevel5_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(30);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuTanya_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(31);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KartuTerkunci_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(32);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Kepiting_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Kerang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(6);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KeranjangBelakang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(13);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KeranjangDepan_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(14);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Kilau_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(33);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KincirBadan_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.KincirBaling_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(6);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Konfeti_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(34);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.Langit_bmp = function() {
 	this.initialize(ss["KebunSegar_atlas_9"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Lebah_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(35);
+(lib.Angka1_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Logo_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+(lib.Angka2_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Angka3_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Lumbung_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
+(lib.Angka4_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Angka5_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Angka6_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Angka7_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PadangDepan_bmp = function() {
+(lib.Angka8_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Angka9_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(9);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Apel_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.ApelSedih_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Awan1_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(10);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Awan2_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Awan3_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(11);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BarisSkor_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BintangKosong_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BintangLaut_bmp = function() {
 	this.initialize(ss["KebunSegar_atlas_7"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PagarKayu_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+(lib.BintangPenuh_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PapanKecil_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(36);
+(lib.Brokoli_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PapanPopup_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(8);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.PapanSoal_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_4"]);
-	this.gotoAndStop(9);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.PasirLaut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_5"]);
+(lib.BtnCentang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Penghitung_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(37);
+(lib.BtnHome_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Piala_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
+(lib.BtnJeda_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
 	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PitaHijau_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(38);
+(lib.BtnKembali_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PitaKrem_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(39);
+(lib.BtnLanjut_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PitaOranye_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(40);
+(lib.BtnMain_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PohonApel_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_6"]);
+(lib.BtnMulaiBesar_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(11);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnMusik_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(12);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnMusikMati_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(13);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnPetunjuk_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(14);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnPetunjukBesar_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(15);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnSilang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(16);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnSkorBesar_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(17);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnSuara_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(18);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnSuaraMati_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(19);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BtnUlang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(20);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BukitJauh_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_4"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.BukitTengah_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_4"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.PohonDaun_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_6"]);
-	this.gotoAndStop(2);
+(lib.BungaPutih_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RumputLautHijau_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(41);
+(lib.Gelembung_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.RumputLautToska_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(42);
+(lib.IkanBadut_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.SemakHijau_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(43);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.SemakStroberi_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(44);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.SinarLaut_bmp = function() {
+(lib.IkanBiru_bmp = function() {
 	this.initialize(ss["KebunSegar_atlas_8"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.SlotPutus_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
-	this.gotoAndStop(45);
+(lib.JalanTanah_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Stroberi_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
-	this.gotoAndStop(8);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TanahLadang_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_7"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnCobaLagi_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(15);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnKembali_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(16);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnLanjut_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(17);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnMainLagi_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(18);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnMenu_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(19);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnOk_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(20);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TbtnSelesai_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_2"]);
-	this.gotoAndStop(21);
-}).prototype = p = new cjs.Sprite();
-
-
-
-(lib.TiraiKrem_bmp = function() {
+(lib.JawabanHijau_bmp = function() {
 	this.initialize(ss["KebunSegar_atlas_8"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Tomat_bmp = function() {
+(lib.JawabanOranye_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.JawabanUngu_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Jeruk_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KarangOranye_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(23);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KarangPink_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(24);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KarangUngu_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(25);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuKosong_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(12);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuLevel1_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(26);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuLevel2_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(27);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuLevel3_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(28);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuLevel4_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(29);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuLevel5_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(30);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuTanya_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(31);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KartuTerkunci_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(32);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Kepiting_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Kerang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KeranjangBelakang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(13);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KeranjangDepan_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(14);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Kilau_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(33);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KincirBadan_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.KincirBaling_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Konfeti_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(34);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Langit_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_2"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Lebah_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(35);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Logo_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_6"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Lumbung_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PadangDepan_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_4"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PagarKayu_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_6"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PapanKecil_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(36);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PapanPopup_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PapanSoal_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_7"]);
+	this.gotoAndStop(9);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PasirLaut_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_6"]);
+	this.gotoAndStop(5);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Penghitung_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(37);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Piala_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(7);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PitaHijau_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(38);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PitaKrem_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(39);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PitaOranye_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(40);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PohonApel_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.PohonDaun_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_5"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.RumputLautHijau_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(41);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.RumputLautToska_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(42);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.SemakHijau_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(43);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.SemakStroberi_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(44);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.SinarLaut_bmp = function() {
 	this.initialize(ss["KebunSegar_atlas_3"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.SlotPutus_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_10"]);
+	this.gotoAndStop(45);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Stroberi_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
+	this.gotoAndStop(8);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TanahLadang_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_4"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnCobaLagi_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(15);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnKembali_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(16);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnLanjut_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(17);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnMainLagi_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(18);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnMenu_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(19);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnOk_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(20);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TbtnSelesai_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_9"]);
+	this.gotoAndStop(21);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.TiraiKrem_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_3"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.Tomat_bmp = function() {
+	this.initialize(ss["KebunSegar_atlas_8"]);
 	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.TunasWortel_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_1"]);
+	this.initialize(ss["KebunSegar_atlas_10"]);
 	this.gotoAndStop(46);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.UburUbur_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
+	this.initialize(ss["KebunSegar_atlas_8"]);
 	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Wortel_bmp = function() {
-	this.initialize(ss["KebunSegar_atlas_3"]);
+	this.initialize(ss["KebunSegar_atlas_8"]);
 	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
@@ -5104,27 +5104,42 @@ if (reversed == null) { reversed = false; }
 				aturMusik();
 			}
 		
-			function umpanBalik(benar, pesan) {
+			// lama: total waktu tampil popup benar (ms), disamakan dengan narasi pujian
+			function umpanBalik(benar, pesan, lama) {
 				var c = new createjs.Container();
 				c.x = W / 2; c.y = H / 2 + 40; c._sk = 1;
 				if (benar) {
+					lama = lama || 2600;
 					var b = buat('BintangPenuh', 0, -40, 1.0, c);
-					Tween.get(b).to({ rotation: 20 }, 250).to({ rotation: -10 }, 250).to({ rotation: 0 }, 200);
-					teks(pesan, 130, '#fff', { judul: true, garis: '#c25e08', tebal: 18, y: 120 }, c);
-					for (var i = 0; i < 8; i++) {
+					// bintang bergoyang pelan & berdenyut selama popup tampil
+					Tween.get(b, { loop: true }).to({ rotation: 12 }, 450, Ease.sineInOut).to({ rotation: -12 }, 900, Ease.sineInOut).to({ rotation: 0 }, 450, Ease.sineInOut);
+					Tween.get(b, { loop: true }).wait(200).to({ scaleX: 1.12, scaleY: 1.12 }, 500, Ease.sineInOut).to({ scaleX: 1, scaleY: 1 }, 500, Ease.sineInOut);
+					var tk = teks(pesan, 130, '#fff', { judul: true, garis: '#c25e08', tebal: 18, y: 120 }, c);
+					tk.scaleX = tk.scaleY = 0;
+					Tween.get(tk).wait(250).to({ scaleX: 1, scaleY: 1 }, 450, Ease.backOut);
+					// kilau keluar dalam dua gelombang
+					for (var i = 0; i < 12; i++) {
 						var k = buat('Kilau', 0, -40, 0.25 + Math.random() * 0.2, lapEfek);
-						k.x = c.x; k.y = c.y - 40;
-						var sudut = i / 8 * Math.PI * 2;
-						Tween.get(k).to({ x: c.x + Math.cos(sudut) * 330, y: c.y - 40 + Math.sin(sudut) * 260, alpha: 0, rotation: 180 }, 800, Ease.quadOut)
+						k.x = c.x; k.y = c.y - 40; k.alpha = 0;
+						var sudut = (i % 6) / 6 * Math.PI * 2 + (i < 6 ? 0 : Math.PI / 6);
+						var jauh = i < 6 ? 1 : 0.75;
+						Tween.get(k).wait(i < 6 ? 150 : 650).to({ alpha: 1 }, 1)
+							.to({ x: c.x + Math.cos(sudut) * 340 * jauh, y: c.y - 40 + Math.sin(sudut) * 270 * jauh, alpha: 0, rotation: 200 }, 1300, Ease.quadOut)
 							.call(function () { this.parent && this.parent.removeChild(this); });
 					}
+					lapEfek.addChild(c);
+					c.scaleX = c.scaleY = 0;
+					Tween.get(c).to({ scaleX: 1, scaleY: 1 }, 550, Ease.backOut).wait(Math.max(400, lama - 550 - 400))
+						.to({ alpha: 0, scaleX: 0.8, scaleY: 0.8 }, 400, Ease.quadIn)
+						.call(function () { Tween.removeTweens(b); lapEfek.removeChild(c); });
+					return;
 				} else {
 					buat('ApelSedih', 0, -40, 1.6, c);
 					teks(pesan, 96, '#fff', { judul: true, garis: '#a82519', tebal: 16, y: 110 }, c);
 				}
 				lapEfek.addChild(c);
 				muncul(c);
-				Tween.get(c).wait(benar ? 950 : 900).to({ alpha: 0, scaleX: 0.7, scaleY: 0.7 }, 200).call(function () { lapEfek.removeChild(c); });
+				Tween.get(c).wait(900).to({ alpha: 0, scaleX: 0.7, scaleY: 0.7 }, 200).call(function () { lapEfek.removeChild(c); });
 			}
 		
 			function jawabBenar(lalu) {
@@ -5134,8 +5149,11 @@ if (reversed == null) { reversed = false; }
 				sfx('sfx_benar');
 				var i = Math.floor(Math.random() * 3);
 				narasi('n_benar_' + (i + 1));
-				umpanBalik(true, ['Hebat!', 'Pintar!', 'Betul!'][i]);
-				tunda(1300, function () {
+				// tunggu sampai pujian selesai diucapkan (minimal 2,6 detik) sebelum soal berikutnya
+				var lama = 2600;
+				if (data.sfx && narasiAktif && narasiAktif.duration) { lama = Math.max(lama, Math.min(4200, narasiAktif.duration + 250)); }
+				umpanBalik(true, ['Hebat!', 'Pintar!', 'Betul!'][i], lama);
+				tunda(lama + 150, function () {
 					kunci = false;
 					if (lalu) { lalu(); }
 					L.soal++;
