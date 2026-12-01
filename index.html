@@ -12,9 +12,28 @@
 <meta charset="UTF-8">
 <meta name="authoring-tool" content="Adobe_Animate_CC">
 <title>KebunSegar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#7cc8f5">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Poppins:wght@700;800&display=swap">
+<style>
+#ks-loading{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2vmin;
+  background:linear-gradient(#5fb8f2 0%,#a9dcff 55%,#8bd16a 55%,#5fae3f 100%);font-family:Poppins,'Segoe UI',Arial,sans-serif;transition:opacity .5s}
+#ks-loading.selesai{opacity:0;pointer-events:none}
+.ks-judul{font-family:'Lilita One','Arial Black',sans-serif;font-size:min(13vmin,110px);line-height:1;color:#7ed957;letter-spacing:1px;
+  -webkit-text-stroke:min(1.6vmin,12px) #5a3418;paint-order:stroke fill;text-shadow:0 1vmin 0 #3b2410}
+.ks-judul span{color:#ffb72b}
+.ks-sub{font-weight:800;font-size:min(3.6vmin,28px);color:#5a3418;background:#fff3d6;border:.6vmin solid #9a5a22;border-radius:99px;padding:.6vmin 3vmin}
+.ks-apel{width:min(20vmin,150px);height:auto;animation:ks-lompat .7s ease-in-out infinite alternate;filter:drop-shadow(0 1.5vmin 0 rgba(0,0,0,.15))}
+@keyframes ks-lompat{from{transform:translateY(0) scale(1.05,.95)}to{transform:translateY(-5vmin) scale(.97,1.03)}}
+.ks-bar{width:min(60vmin,480px);height:min(5vmin,38px);background:#fff3d6;border:.7vmin solid #9a5a22;border-radius:99px;overflow:hidden;box-shadow:0 .8vmin 0 #6b3d15}
+.ks-isi{height:100%;width:0;background:linear-gradient(#8be05e,#4caf27);border-radius:99px;transition:width .25s}
+.ks-persen{font-weight:800;font-size:min(3.4vmin,26px);color:#fff;text-shadow:0 .3vmin 0 #3b6b1c}
+</style>
+
 <!-- write your code here -->
-<script src="https://code.createjs.com/1.0.0/createjs.min.js"></script>
-<script src="KebunSegar.js"></script>
+<script src="https://code.createjs.com/1.0.0/createjs.min.js" defer></script>
+<script src="KebunSegar.js" defer></script>
 <script>
 var canvas, stage, exportRoot, anim_container, dom_overlay_container, fnStartAnimation;
 function init() {
@@ -26,6 +45,11 @@ function init() {
 	var loader = new createjs.LoadQueue(false);
 	loader.installPlugin(createjs.Sound);
 	loader.addEventListener("fileload", function(evt){handleFileLoad(evt,comp)});
+	loader.addEventListener("progress", function (e) {
+		var p = Math.round(e.progress * 100);
+		document.getElementById("ks-isi").style.width = p + "%";
+		document.getElementById("ks-persen").textContent = "Memuat... " + p + "%";
+	});
 	loader.addEventListener("complete", function(evt){handleComplete(evt,comp)});
 	var lib=comp.getLibrary();
 	loader.loadManifest(lib.properties.manifest);
@@ -55,6 +79,9 @@ function handleComplete(evt,comp) {
 	AdobeAn.makeResponsive(false,'both',false,1,[canvas,anim_container,dom_overlay_container]);	
 	AdobeAn.compositionLoaded(lib.properties.id);
 	fnStartAnimation();
+	var ksL = document.getElementById("ks-loading");
+	ksL.className = "selesai";
+	setTimeout(function () { ksL.parentNode && ksL.parentNode.removeChild(ksL); }, 600);
 }
 function playSound(id, loop, offset) {
 	return createjs.Sound.play(id, {'interrupt':createjs.Sound.INTERRUPT_EARLY, 'loop': loop, 'offset': offset});}
@@ -62,6 +89,21 @@ function playSound(id, loop, offset) {
 <!-- write your code here -->
 </head>
 <body onload="init();" style="margin:0px;">
+<div id="ks-loading">
+	<svg class="ks-apel" xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256"><defs><radialGradient id="rg1" cx="38%" cy="32%" r="72%"><stop offset="0" stop-color="#ff8a7a"/><stop offset="0.5" stop-color="#ef3b33"/><stop offset="1" stop-color="#c11d22"/></radialGradient></defs>
+<path d="M128 80 C 104 54 44 56 38 124 C 32 188 84 234 128 222 C 172 234 224 188 218 124 C 212 56 152 54 128 80 Z" fill="url(#rg1)" stroke="#7a1418" stroke-width="8" stroke-linejoin="round"/>
+<path d="M110 88 Q128 100 146 88" fill="none" stroke="#9e1a1f" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+<ellipse cx="80" cy="122" rx="15" ry="30" transform="rotate(22 80 122)" fill="#fff" opacity=".6"/>
+<circle cx="98" cy="90" r="7" fill="#fff" opacity=".55"/>
+<path d="M128 88 C 128 66 131 48 141 32" fill="none" stroke="#5b3416" stroke-width="11" stroke-linecap="round"/>
+<path d="M139 52 C 150 26 188 20 204 34 C 191 58 161 66 139 52 Z" fill="#62c83f" stroke="#2f7a1a" stroke-width="6" stroke-linejoin="round"/>
+<path d="M146 49 C 162 42 178 38 194 35" fill="none" stroke="#2f7a1a" stroke-width="3.5" stroke-linecap="round"/></svg>
+	<div class="ks-judul">Kebun <span>Segar</span></div>
+	<div class="ks-bar"><div class="ks-isi" id="ks-isi"></div></div>
+	<div class="ks-persen" id="ks-persen">Memuat... 0%</div>
+	<div class="ks-sub">Ayo berhitung sambil panen buah dan sayur!</div>
+</div>
+
 	<div id="animation_container" style="background-color:rgba(255, 243, 214, 1.00); width:1920px; height:1080px">
 		<canvas id="canvas" width="1920" height="1080" style="position: absolute; display: block; background-color:rgba(255, 243, 214, 1.00);"></canvas>
 		<div id="dom_overlay_container" style="pointer-events:none; overflow:hidden; width:1920px; height:1080px; position: absolute; left: 0px; top: 0px; display: block;">
