@@ -1,12 +1,5 @@
 <!DOCTYPE html>
-<!--
-	NOTES:
-	1. All tokens are represented by '$' sign in the template.
-	2. You can write your code only wherever mentioned.
-	3. All occurrences of existing tokens will be replaced by their appropriate values.
-	4. Blank lines will be removed automatically.
-	5. Remove unnecessary comments before creating your template.
--->
+
 <html>
 <head>
 <meta charset="UTF-8">
@@ -31,7 +24,7 @@
 .ks-persen{font-weight:800;font-size:min(3.4vmin,26px);color:#fff;text-shadow:0 .3vmin 0 #3b6b1c}
 </style>
 
-<!-- write your code here -->
+
 <script src="https://code.createjs.com/1.0.0/createjs.min.js" defer></script>
 <script src="KebunSegar.js?v=a28e8e77" defer></script>
 <script>
@@ -59,7 +52,7 @@ function handleFileLoad(evt, comp) {
 	if (evt && (evt.item.type == "image")) { images[evt.item.id] = evt.result; }	
 }
 function handleComplete(evt,comp) {
-	//This function is always called, irrespective of the content. You can use the variable "stage" after it is created in token create_stage.
+
 	var lib=comp.getLibrary();
 	var ss=comp.getSpriteSheet();
 	var queue = evt.target;
@@ -69,13 +62,13 @@ function handleComplete(evt,comp) {
 	}
 	exportRoot = new lib.KebunSegar();
 	stage = new lib.Stage(canvas);	
-	//Registers the "tick" event listener.
+
 	fnStartAnimation = function() {
 		stage.addChild(exportRoot);
 		createjs.Ticker.framerate = lib.properties.fps;
 		createjs.Ticker.addEventListener("tick", stage);
 	}	    
-	//Code to support hidpi screens and responsive scaling.
+
 	AdobeAn.makeResponsive(false,'both',false,1,[canvas,anim_container,dom_overlay_container]);	
 	AdobeAn.compositionLoaded(lib.properties.id);
 	fnStartAnimation();
@@ -86,7 +79,7 @@ function handleComplete(evt,comp) {
 function playSound(id, loop, offset) {
 	return createjs.Sound.play(id, {'interrupt':createjs.Sound.INTERRUPT_EARLY, 'loop': loop, 'offset': offset});}
 </script>
-<!-- write your code here -->
+	
 </head>
 <body onload="init();" style="margin:0px;">
 <div id="ks-loading">
